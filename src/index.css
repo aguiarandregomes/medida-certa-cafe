@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+}
+
+/* Garante contraste e evita zoom no iOS */
+input,
+button {
+  font-size: 16px;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.9) translateY(8px);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+/* Legenda nunca cortada - garantido via overflow-visible nos containers específicos */
